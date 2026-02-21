@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird Pro | Serene Flight</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-overlay">
+            <!-- Start Screen -->
+            <div id="start-screen" class="screen">
+                <h1 class="game-title">FLAPPY<span>PRO</span></h1>
+                <p class="subtitle">A Serene Flight Experience</p>
+                <div class="bird-preview"></div>
+                <button id="start-button">START FLIGHT</button>
+                <p class="hint">Press SPACE or CLICK to flap</p>
+            </div>
+
+            <!-- HUD -->
+            <div id="hud" class="hidden">
+                <div class="score-container">
+                    <span id="score">0</span>
+                </div>
+            </div>
+
+            <!-- Game Over Screen -->
+            <div id="game-over-screen" class="screen hidden">
+                <h2>FLIGHT ENDED</h2>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="label">SCORE</span>
+                        <span id="final-score" class="value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="label">BEST</span>
+                        <span id="best-score" class="value">0</span>
+                    </div>
+                </div>
+                <button id="restart-button">TRY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
