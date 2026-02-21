@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Runner | Subway Surfers Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <meta name="description" content="A high-octane 3D endless runner game with neon aesthetics. Jump, slide, and survive the subway trails.">
+</head>
+<body>
+    <div id="game-container">
+        <!-- HUD -->
+        <div id="hud">
+            <div class="score-container glass">
+                <span class="label">SCORE</span>
+                <span id="score">00000</span>
+            </div>
+            <div class="multiplier-container glass">
+                <span class="label">X</span>
+                <span id="multiplier">1</span>
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="overlay">
+            <h1 class="game-title">NEON SURFER</h1>
+            <p class="subtitle">Dodge the trains, surf the rails</p>
+            <div class="controls-hint">
+                <div class="key">← / A</div>
+                <div class="key">↑ / W / SPACE</div>
+                <div class="key">↓ / S</div>
+                <div class="key">→ / D</div>
+            </div>
+            <button id="start-button" class="btn-primary">START SURFING</button>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="overlay hidden">
+            <h2 class="game-over-title">CRASHED!</h2>
+            <div class="final-score">
+                <span class="label">FINAL SCORE</span>
+                <span id="final-score-val">0</span>
+            </div>
+            <button id="restart-button" class="btn-secondary">RETRY</button>
+        </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
